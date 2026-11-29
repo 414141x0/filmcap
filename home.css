@@ -577,3 +577,5 @@ section:not(.story) { padding: clamp(72px, 11vw, 150px) clamp(16px, 6vw, 96px); 
 .foot .links { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 15px; }
 .foot .links a { color: var(--ink); text-decoration: none; }
 .foot a { color: var(--soft); }
+/* The CodeHype badge: only as wide as itself, so the space beside it is not a link. */
+.foot > a { justify-self: start; width: min(180px, 100%); line-height: 0; }
